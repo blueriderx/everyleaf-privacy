@@ -16,11 +16,17 @@
   .m-only { display: none; }
   @media (hover: none) and (pointer: coarse) { .m-only { display: block; } .d-only { display: none; } }
   .in-app .support { display: none; }
+  .os-win .dl-win, .os-mac .dl-mac { display: none; } /* 지금 쓰는 플랫폼의 받기 링크는 숨김 */
   hr { margin: 3rem 0; border: 0; border-top: 1px solid #ddd; }
   @media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } hr { border-color: #333; } a { color: #8ab4f8; } }
 </style>
 <!-- Android·iOS 앱에서 열 때(?app=mobile)는 후원을 숨김(스토어 결제 정책) -->
-<script>if (new URLSearchParams(location.search).get('app') === 'mobile') document.documentElement.classList.add('in-app');</script>
+<script>
+  const c = document.documentElement.classList, ua = navigator.userAgent;
+  if (new URLSearchParams(location.search).get('app') === 'mobile') c.add('in-app');
+  if (/Windows/.test(ua)) c.add('os-win');
+  else if (/Macintosh/.test(ua) && navigator.maxTouchPoints < 2) c.add('os-mac'); // iPad 도 Macintosh 로 보고함
+</script>
 </head>
 <body>
 <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
@@ -32,8 +38,8 @@
 
 <h2>다른 기기용 받기</h2>
 <ul class="links">
-  <li><a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Windows 버전 (Microsoft Store)</a></li>
-  <li><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac 버전</a></li>
+  <li class="dl-win"><a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Windows 버전 (Microsoft Store)</a></li>
+  <li class="dl-mac"><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac 버전</a></li>
 </ul>
 
 <div class="support">
@@ -56,8 +62,8 @@
 
 <h2>Get it for other devices</h2>
 <ul class="links">
-  <li><a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Windows (Microsoft Store)</a></li>
-  <li><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac</a></li>
+  <li class="dl-win"><a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Windows (Microsoft Store)</a></li>
+  <li class="dl-mac"><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac</a></li>
 </ul>
 
 <div class="support">
