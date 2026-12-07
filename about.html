@@ -17,9 +17,14 @@
   @media (hover: none) and (pointer: coarse) { .m-only { display: block; } .d-only { display: none; } }
   .in-app .support { display: none; }
   .os-win .dl-win, .os-mac .dl-mac, .os-android .dl-android { display: none; } /* 지금 쓰는 플랫폼의 받기 링크는 숨김 */
-  hr { margin: 3rem 0; border: 0; border-top: 1px solid #ddd; }
-  @media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } hr { border-color: #333; } a { color: #8ab4f8; } }
+  [data-lang=ko] #en, [data-lang=en] #ko, hr { display: none; } /* 한 언어만 */
+  @media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } a { color: #8ab4f8; } }
 </style>
+<script>
+  // 한 언어만 표시: #ko/#en(앱이 앱 언어로 넘김) → 없으면 브라우저 언어(ko 면 한국어, 그 외 영어). 위 nav 로 전환
+  const setLang = () => { const h = location.hash.slice(1), l = h === 'ko' || h === 'en' ? h : navigator.language.startsWith('ko') ? 'ko' : 'en'; document.documentElement.dataset.lang = l; document.documentElement.lang = l; };
+  setLang(); addEventListener('hashchange', setLang);
+</script>
 <!-- Android·iOS 앱에서 열 때(?app=mobile)는 후원을 숨김(스토어 결제 정책) -->
 <script>
   // ?app=<os>: 앱이 넘기는 플랫폼(android|ios|mac|win|web). web·없음(브라우저로 직접 연 경우)은 user agent 로 판별
@@ -55,7 +60,7 @@
 </div>
 
 <h2>개인정보처리방침</h2>
-<p><a href="index.html">개인정보처리방침 보기</a> · 문의: <a href="mailto:blueridedmin@gmail.com">blueridedmin@gmail.com</a></p>
+<p><a href="index.html#ko">개인정보처리방침 보기</a> · 문의: <a href="mailto:blueridedmin@gmail.com">blueridedmin@gmail.com</a></p>
 </section>
 
 <hr>
@@ -78,7 +83,7 @@
 </div>
 
 <h2>Privacy policy</h2>
-<p><a href="index.html">Read the privacy policy</a> · Contact: <a href="mailto:blueridedmin@gmail.com">blueridedmin@gmail.com</a></p>
+<p><a href="index.html#en">Read the privacy policy</a> · Contact: <a href="mailto:blueridedmin@gmail.com">blueridedmin@gmail.com</a></p>
 </section>
 <script>
   // 앱 안 iframe 일 때만: 바깥 링크는 앱이 시스템 브라우저로 열고, Esc·뒤로 키는 앱의 뒤로(키 규칙은 앱 src/nav.ts isBackKey 와 같음)
