@@ -11,6 +11,11 @@
   .meta { color: #666; font-size: .9rem; }
   nav a { margin-right: 1rem; }
   .coffee { margin: 0 0 1rem; }
+  .m-only { display: none; }
+  .qrs { display: flex; gap: 1.5rem; margin-top: .5rem; }
+  .qrs figure { margin: 0; text-align: center; font-size: .9rem; }
+  .qrs img { display: block; background: #fff; border-radius: 8px; }
+  @media (hover: none) and (pointer: coarse) { .m-only { display: block; } .d-only { display: none; } }
   hr { margin: 3rem 0; border: 0; border-top: 1px solid #ddd; }
   @media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } .meta { color: #999; } hr { border-color: #333; } a { color: #8ab4f8; } }
 </style>
@@ -19,7 +24,9 @@
 <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
 
 <section id="ko" lang="ko">
-<p class="coffee"><a href="https://qr.kakaopay.com/2810060111426499510029069c402730">☕ 커피 한 잔 후원하기(카카오페이)</a></p>
+<p class="coffee m-only"><a href="https://qr.kakaopay.com/2810060111426499510029069c402730">☕ 커피 한 잔 후원하기(카카오페이)</a></p>
+<div class="coffee d-only">☕ 커피 한 잔 후원하기 — 휴대폰으로 찍어 주세요
+<div class="qrs"><figure><img src="kakao.jpg" width="180" height="180" alt="카카오페이 후원 QR 코드"><figcaption>카카오페이</figcaption></figure><figure><img src="toss.jpg" width="180" height="180" alt="토스 후원 QR 코드"><figcaption>토스</figcaption></figure></div></div>
 <h1>Everyleaf(모든리더) 개인정보처리방침</h1>
 <p class="meta">시행일: 2026년 12월 7일</p>
 
