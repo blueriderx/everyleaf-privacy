@@ -16,16 +16,20 @@
   .m-only { display: none; }
   @media (hover: none) and (pointer: coarse) { .m-only { display: block; } .d-only { display: none; } }
   .in-app .support { display: none; }
-  .os-win .dl-win, .os-mac .dl-mac { display: none; } /* 지금 쓰는 플랫폼의 받기 링크는 숨김 */
+  .os-win .dl-win, .os-mac .dl-mac, .os-android .dl-android { display: none; } /* 지금 쓰는 플랫폼의 받기 링크는 숨김 */
   hr { margin: 3rem 0; border: 0; border-top: 1px solid #ddd; }
   @media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } hr { border-color: #333; } a { color: #8ab4f8; } }
 </style>
 <!-- Android·iOS 앱에서 열 때(?app=mobile)는 후원을 숨김(스토어 결제 정책) -->
 <script>
+  // ?app=<os>: 앱이 넘기는 플랫폼(android|ios|mac|win|web). web·없음(브라우저로 직접 연 경우)은 user agent 로 판별
   const c = document.documentElement.classList, ua = navigator.userAgent;
-  if (new URLSearchParams(location.search).get('app') === 'mobile') c.add('in-app');
-  if (/Windows/.test(ua)) c.add('os-win');
-  else if (/Macintosh/.test(ua) && navigator.maxTouchPoints < 2) c.add('os-mac'); // iPad 도 Macintosh 로 보고함
+  const app = new URLSearchParams(location.search).get('app');
+  if (app === 'android' || app === 'ios') c.add('in-app'); // 모바일 앱: 후원 숨김
+  const os = ['android', 'mac', 'win'].includes(app) ? app : app === 'ios' ? ''
+    : /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'win'
+    : /Macintosh/.test(ua) && navigator.maxTouchPoints < 2 ? 'mac' : ''; // iPad 도 Macintosh 로 보고함
+  if (os) c.add('os-' + os); // 지금 쓰는 플랫폼의 받기 링크는 숨김
 </script>
 </head>
 <body>
@@ -38,8 +42,9 @@
 
 <h2>다른 기기용 받기</h2>
 <ul class="links">
-  <li class="dl-win"><a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Windows 버전 (Microsoft Store)</a></li>
+  <li class="dl-win">Windows 버전: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe">설치 파일 받기</a> · <a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Microsoft Store</a></li>
   <li class="dl-mac"><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac 버전</a></li>
+  <li class="dl-android">Android 버전: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk">APK 받기</a></li>
 </ul>
 
 <div class="support">
@@ -62,8 +67,9 @@
 
 <h2>Get it for other devices</h2>
 <ul class="links">
-  <li class="dl-win"><a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Windows (Microsoft Store)</a></li>
+  <li class="dl-win">Windows: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe">Download installer</a> · <a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Microsoft Store</a></li>
   <li class="dl-mac"><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac</a></li>
+  <li class="dl-android">Android: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk">Download APK</a></li>
 </ul>
 
 <div class="support">
@@ -74,5 +80,27 @@
 <h2>Privacy policy</h2>
 <p><a href="index.html">Read the privacy policy</a> · Contact: <a href="mailto:blueridedmin@gmail.com">blueridedmin@gmail.com</a></p>
 </section>
+<script>
+  // 앱 안 iframe 일 때만: 바깥 링크는 앱이 시스템 브라우저로 열고, Esc·뒤로 키는 앱의 뒤로(키 규칙은 앱 src/nav.ts isBackKey 와 같음)
+  if (window.parent !== window) {
+    const send = (m) => parent.postMessage(m, '*');
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest && e.target.closest('a[href]');
+      if (!a || new URL(a.href).origin === location.origin) return;
+      e.preventDefault();
+      send({ everyleaf: 'open', href: a.href });
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.repeat) return;
+      const plain = !e.altKey && !e.metaKey && !e.ctrlKey;
+      const back = e.key === 'Escape' || (e.key === 'Backspace' && plain)
+        || (e.key === 'ArrowLeft' && e.altKey && !e.metaKey && !e.ctrlKey)
+        || (e.key === '[' && e.metaKey && !e.altKey && !e.ctrlKey);
+      if (!back) return;
+      e.preventDefault();
+      send({ everyleaf: 'back' });
+    });
+  }
+</script>
 </body>
 </html>
