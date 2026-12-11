@@ -16,7 +16,6 @@
   .m-only { display: none; }
   @media (hover: none) and (pointer: coarse) { .m-only { display: block; } .d-only { display: none; } }
   .in-app .support { display: none; }
-  .os-win .dl-win, .os-mac .dl-mac, .os-android .dl-android { display: none; } /* 지금 쓰는 플랫폼의 받기 링크는 숨김 */
   [data-lang=ko] #en, [data-lang=en] #ko, hr { display: none; } /* 한 언어만 */
   @media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } a { color: #8ab4f8; } }
 </style>
@@ -27,14 +26,9 @@
 </script>
 <!-- Android·iOS 앱에서 열 때(?app=mobile)는 후원을 숨김(스토어 결제 정책) -->
 <script>
-  // ?app=<os>: 앱이 넘기는 플랫폼(android|ios|mac|win|web). web·없음(브라우저로 직접 연 경우)은 user agent 로 판별
-  const c = document.documentElement.classList, ua = navigator.userAgent;
+  // ?app=<os>: 앱이 넘기는 플랫폼(android|ios|mac|win|web)
   const app = new URLSearchParams(location.search).get('app');
-  if (app === 'android' || app === 'ios') c.add('in-app'); // 모바일 앱: 후원 숨김
-  const os = ['android', 'mac', 'win'].includes(app) ? app : app === 'ios' ? ''
-    : /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'win'
-    : /Macintosh/.test(ua) && navigator.maxTouchPoints < 2 ? 'mac' : ''; // iPad 도 Macintosh 로 보고함
-  if (os) c.add('os-' + os); // 지금 쓰는 플랫폼의 받기 링크는 숨김
+  if (app === 'android' || app === 'ios') document.documentElement.classList.add('in-app'); // 모바일 앱: 후원 숨김
 </script>
 </head>
 <body>
@@ -45,11 +39,12 @@
 <p>txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 리더입니다. 읽던 위치를 기억하고, 형광펜·메모·책갈피, 글꼴과 넘김 효과를 내 마음대로 바꿀 수 있습니다. 광고가 없고 개인정보를 수집하지 않습니다.</p>
 <p>지원 형식: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip</p>
 
-<h2>다른 기기용 받기</h2>
+<h2>다운로드</h2>
 <ul class="links">
-  <li class="dl-win">Windows 버전: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe">설치 파일 받기</a> · <a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Microsoft Store</a></li>
-  <li class="dl-mac"><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac 버전</a></li>
-  <li class="dl-android">Android 버전: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk">APK 받기</a></li>
+  <li>Windows: <a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Microsoft Store</a> · <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe">설치 파일 받기</a></li>
+  <li>Mac: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-mac.zip">앱 받기(zip)</a></li>
+  <li>Android: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk">APK 받기</a></li>
+  <li>웹: <a href="https://everyleaf.everyleaf.workers.dev/">브라우저에서 바로 쓰기</a></li>
 </ul>
 
 <div class="support">
@@ -70,11 +65,12 @@
 <p>A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more — all in one place. It remembers where you stopped, supports highlights, notes and bookmarks, and lets you adjust fonts and page-turn effects. No ads, no data collection.</p>
 <p>Supported formats: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip</p>
 
-<h2>Get it for other devices</h2>
+<h2>Download</h2>
 <ul class="links">
-  <li class="dl-win">Windows: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe">Download installer</a> · <a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Microsoft Store</a></li>
-  <li class="dl-mac"><a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest">Mac</a></li>
-  <li class="dl-android">Android: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk">Download APK</a></li>
+  <li>Windows: <a href="https://apps.microsoft.com/detail/9PF8N3MCN6D8">Microsoft Store</a> · <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe">Download installer</a></li>
+  <li>Mac: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-mac.zip">Download app (zip)</a></li>
+  <li>Android: <a href="https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk">Download APK</a></li>
+  <li>Web: <a href="https://everyleaf.everyleaf.workers.dev/">Use it in your browser</a></li>
 </ul>
 
 <div class="support">
