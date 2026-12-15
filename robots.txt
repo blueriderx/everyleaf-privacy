@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blueriderx.github.io/everyleaf-privacy/sitemap.xml
