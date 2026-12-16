@@ -8,7 +8,13 @@
 
 txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 리더입니다. 읽던 위치를 기억하고, 형광펜·메모·책갈피를 쓸 수 있으며, 글꼴과 넘김 효과를 마음대로 바꿀 수 있습니다. 광고가 없고 개인정보를 수집하지 않습니다.
 
-**지원 형식**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip
+**지원 형식**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
+
+### 0.1.4 바뀐 점 (2026-12-16)
+
+- **Kindle 형식 읽기**: mobi·azw3·azw 책을 엽니다(목차·표지·그림·책 안 링크 포함). DRM 이 걸린 책은 열 수 없습니다.
+- **Mac 파일 연결**: Finder 에서 책 파일을 **다른 앱으로 열기 → 모든리더**로 바로 엽니다. epub·fb2·mobi·cbz 등은 기본 앱으로도 지정할 수 있습니다.
+- **최근 파일 실행 취소**: 서재 최근 파일 카드를 ✕ 로 뺀 뒤 **실행 취소**로 되돌릴 수 있습니다.
 
 ### 다운로드
 
@@ -36,7 +42,13 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 
 A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more — all in one place. It remembers where you stopped, supports highlights, notes and bookmarks, and lets you adjust fonts and page-turn effects. No ads, no data collection.
 
-**Supported formats**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip
+**Supported formats**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
+
+### What's new in 0.1.4 (2026-12-16)
+
+- **Kindle formats**: opens mobi, azw3 and azw books (table of contents, cover, images and internal links). DRM-protected books can't be opened.
+- **Mac file association**: open a book file straight from Finder with **Open With → Everyleaf**. epub, fb2, mobi, cbz and others can also be set as default.
+- **Undo for recent files**: after removing a recent-file card with ✕, tap **Undo** to bring it back.
 
 ### Download
 
