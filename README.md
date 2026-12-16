@@ -15,6 +15,7 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 - **Kindle 형식 읽기**: mobi·azw3·azw 책을 엽니다(목차·표지·그림·책 안 링크 포함). DRM 이 걸린 책은 열 수 없습니다.
 - **Mac 파일 연결**: Finder 에서 책 파일을 **다른 앱으로 열기 → 모든리더**로 바로 엽니다. epub·fb2·mobi·cbz 등은 기본 앱으로도 지정할 수 있습니다.
 - **최근 파일 실행 취소**: 서재 최근 파일 카드를 ✕ 로 뺀 뒤 **실행 취소**로 되돌릴 수 있습니다.
+- **인터페이스 색상**: 설정 > 화면에서 앱 화면을 시스템 설정 따름·라이트·다크로 고를 수 있습니다.
 
 ### 다운로드
 
@@ -49,6 +50,7 @@ A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more �
 - **Kindle formats**: opens mobi, azw3 and azw books (table of contents, cover, images and internal links). DRM-protected books can't be opened.
 - **Mac file association**: open a book file straight from Finder with **Open With → Everyleaf**. epub, fb2, mobi, cbz and others can also be set as default.
 - **Undo for recent files**: after removing a recent-file card with ✕, tap **Undo** to bring it back.
+- **Interface color**: in Settings > Appearance, choose System, Light or Dark for the app screens.
 
 ### Download
 
