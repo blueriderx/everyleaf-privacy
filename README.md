@@ -1,0 +1,59 @@
+# 모든리더 · Everyleaf
+
+[한국어](#모든리더) · [English](#everyleaf)
+
+![Everyleaf](og.png)
+
+## 모든리더
+
+txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 리더입니다. 읽던 위치를 기억하고, 형광펜·메모·책갈피를 쓸 수 있으며, 글꼴과 넘김 효과를 마음대로 바꿀 수 있습니다. 광고가 없고 개인정보를 수집하지 않습니다.
+
+**지원 형식**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip
+
+### 다운로드
+
+| 플랫폼 | 받기 |
+|---|---|
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9PF8N3MCN6D8) · [설치 파일](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe) |
+| Mac | [앱 받기(zip)](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-mac.zip) |
+| Android | [APK 받기](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk) |
+| 웹 | [브라우저에서 바로 쓰기](https://everyleaf.everyleaf.workers.dev/) |
+
+지난 버전은 [Releases](https://github.com/blueriderx/everyleaf-privacy/releases)에 있습니다.
+
+### 링크
+
+- [소개 페이지](https://blueriderx.github.io/everyleaf-privacy/about.html)
+- [개인정보처리방침](https://blueriderx.github.io/everyleaf-privacy/)
+- 후원: [Buy me a coffee](https://buymeacoffee.com/blueriderxm)
+- 문의: [blueridedmin@gmail.com](mailto:blueridedmin@gmail.com)
+
+이 저장소에는 개인정보처리방침·소개 페이지(GitHub Pages)와 배포 파일(Releases)만 있습니다. 앱 소스 코드는 공개하지 않습니다.
+
+---
+
+## Everyleaf
+
+A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more — all in one place. It remembers where you stopped, supports highlights, notes and bookmarks, and lets you adjust fonts and page-turn effects. No ads, no data collection.
+
+**Supported formats**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip
+
+### Download
+
+| Platform | Get it |
+|---|---|
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9PF8N3MCN6D8) · [Installer](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe) |
+| Mac | [Download app (zip)](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-mac.zip) |
+| Android | [Download APK](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk) |
+| Web | [Use it in your browser](https://everyleaf.everyleaf.workers.dev/) |
+
+Older versions are on [Releases](https://github.com/blueriderx/everyleaf-privacy/releases).
+
+### Links
+
+- [About page](https://blueriderx.github.io/everyleaf-privacy/about.html)
+- [Privacy policy](https://blueriderx.github.io/everyleaf-privacy/)
+- Support: [Buy me a coffee](https://buymeacoffee.com/blueriderxm)
+- Contact: [blueridedmin@gmail.com](mailto:blueridedmin@gmail.com)
+
+This repository holds only the privacy policy and about page (GitHub Pages) and release files. The app's source code is not public.
