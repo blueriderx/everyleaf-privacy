@@ -6,16 +6,17 @@
 
 ## 모든리더
 
-txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 리더입니다. 읽던 위치를 기억하고, 형광펜·메모·책갈피를 쓸 수 있으며, 글꼴과 넘김 효과를 마음대로 바꿀 수 있습니다. 광고가 없고 개인정보를 수집하지 않습니다.
+txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 리더입니다. 읽던 위치를 기억하고, 형광펜·메모·책갈피를 쓸 수 있으며, 글꼴과 넘김 효과를 마음대로 바꿀 수 있습니다. 광고가 없고 개발자는 개인정보를 수집하지 않습니다.
 
 **지원 형식**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
 
-### 0.1.4 바뀐 점 (2026-12-16)
+### 0.1.6 바뀐 점 (2026-12-26)
 
-- **Kindle 형식 읽기**: mobi·azw3·azw 책을 엽니다(목차·표지·그림·책 안 링크 포함). DRM 이 걸린 책은 열 수 없습니다.
-- **Mac 파일 연결**: Finder 에서 책 파일을 **다른 앱으로 열기 → 모든리더**로 바로 엽니다. epub·fb2·mobi·cbz 등은 기본 앱으로도 지정할 수 있습니다.
-- **최근 파일 실행 취소**: 서재 최근 파일 카드를 ✕ 로 뺀 뒤 **실행 취소**로 되돌릴 수 있습니다.
-- **인터페이스 색상**: 설정 > 화면에서 앱 화면을 시스템 설정 따름·라이트·다크로 고를 수 있습니다.
+- **번역**: 글로 된 책의 지금 쪽을 기기 안에서 번역합니다(Android, iOS·macOS 26 이상. Android 는 Google 번역 사용).
+- **컷 보기**: 휴대폰처럼 작은 화면에서 만화를 한 컷씩 크게 봅니다.
+- **확대**: 이미지 책과 PDF 를 두 손가락이나 두 번 탭으로 확대합니다.
+- **보기 전체화면 옵션**: 전체화면에서 작업표시줄(Windows)·Dock 과 메뉴 막대(Mac)·내비게이션 바(Android)를 남길 수 있습니다.
+- **기본 문자 인코딩**: 자동으로 알아내지 못한 글에 쓸 인코딩을 설정에서 고릅니다.
 
 ### 다운로드
 
@@ -41,16 +42,17 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 
 ## Everyleaf
 
-A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more — all in one place. It remembers where you stopped, supports highlights, notes and bookmarks, and lets you adjust fonts and page-turn effects. No ads, no data collection.
+A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more — all in one place. It remembers where you stopped, supports highlights, notes and bookmarks, and lets you adjust fonts and page-turn effects. No ads, and the developer collects no data.
 
 **Supported formats**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
 
-### What's new in 0.1.4 (2026-12-16)
+### What's new in 0.1.6 (2026-12-26)
 
-- **Kindle formats**: opens mobi, azw3 and azw books (table of contents, cover, images and internal links). DRM-protected books can't be opened.
-- **Mac file association**: open a book file straight from Finder with **Open With → Everyleaf**. epub, fb2, mobi, cbz and others can also be set as default.
-- **Undo for recent files**: after removing a recent-file card with ✕, tap **Undo** to bring it back.
-- **Interface color**: in Settings > Appearance, choose System, Light or Dark for the app screens.
+- **Translation**: translates the current page of a text book on your device (Android; iOS and macOS 26 or later. Android uses Google Translate).
+- **Panel view**: read comics one enlarged panel at a time on small screens such as phones.
+- **Zoom**: enlarge image books and PDFs by pinching or double-tapping.
+- **Full screen option**: keep the taskbar (Windows), the Dock and menu bar (Mac) or the navigation bar (Android) visible in full screen.
+- **Default text encoding**: choose the encoding used when a text file's encoding can't be detected.
 
 ### Download
 
