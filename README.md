@@ -12,9 +12,10 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 
 ### 0.1.6 바뀐 점 (2026-12-26)
 
-- **번역**: 글로 된 책의 지금 쪽을 기기 안에서 번역합니다(Android, iOS·macOS 26 이상. Android 는 Google 번역 사용).
-- **컷 보기**: 휴대폰처럼 작은 화면에서 만화를 한 컷씩 크게 봅니다.
-- **확대**: 이미지 책과 PDF 를 두 손가락이나 두 번 탭으로 확대합니다.
+- **번역**: 글로 된 책의 지금 쪽을 기기 안에서 번역해 그 자리에 보여 줍니다(Android, iOS·macOS 26 이상. Android 는 Google 번역 사용).
+- **컷 보기**: 만화를 한 컷씩 잘라 크게 봅니다. 세로로 스크롤하는 웹툰에서도 됩니다.
+- **확대**: 이미지 책과 PDF 를 확대 버튼, 두 손가락, 두 번 탭으로 확대합니다.
+- **보기 옵션**: 글 책·PDF·이미지 책에 맞는 항목만 나옵니다.
 - **보기 전체화면 옵션**: 전체화면에서 작업표시줄(Windows)·Dock 과 메뉴 막대(Mac)·내비게이션 바(Android)를 남길 수 있습니다.
 - **기본 문자 인코딩**: 자동으로 알아내지 못한 글에 쓸 인코딩을 설정에서 고릅니다.
 
@@ -48,9 +49,10 @@ A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more �
 
 ### What's new in 0.1.6 (2026-12-26)
 
-- **Translation**: translates the current page of a text book on your device (Android; iOS and macOS 26 or later. Android uses Google Translate).
-- **Panel view**: read comics one enlarged panel at a time on small screens such as phones.
-- **Zoom**: enlarge image books and PDFs by pinching or double-tapping.
+- **Translation**: translates the current page of a text book in place, on your device (Android; iOS and macOS 26 or later. Android uses Google Translate).
+- **Panel view**: read comics one cropped, enlarged panel at a time, including vertically scrolling webtoons.
+- **Zoom**: enlarge image books and PDFs with the Zoom button, by pinching or by double-tapping.
+- **Display options**: only the items that apply to text books, PDFs or image books are shown.
 - **Full screen option**: keep the taskbar (Windows), the Dock and menu bar (Mac) or the navigation bar (Android) visible in full screen.
 - **Default text encoding**: choose the encoding used when a text file's encoding can't be detected.
 
