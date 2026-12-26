@@ -37,7 +37,7 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 - 후원: [Buy me a coffee](https://buymeacoffee.com/blueriderxm)
 - 문의: [blueridedmin@gmail.com](mailto:blueridedmin@gmail.com)
 
-이 저장소에는 개인정보처리방침·소개 페이지(GitHub Pages)와 배포 파일(Releases)만 있습니다. 앱 소스 코드는 공개하지 않습니다.
+이 저장소에는 개인정보처리방침·소개 페이지(GitHub Pages)와 배포 파일(Releases)만 있습니다. 앱 소스 코드는 [blueriderx/everyleaf](https://github.com/blueriderx/everyleaf)에 있습니다(MIT).
 
 ---
 
@@ -74,4 +74,4 @@ Older versions are on [Releases](https://github.com/blueriderx/everyleaf-privacy
 - Support: [Buy me a coffee](https://buymeacoffee.com/blueriderxm)
 - Contact: [blueridedmin@gmail.com](mailto:blueridedmin@gmail.com)
 
-This repository holds only the privacy policy and about page (GitHub Pages) and release files. The app's source code is not public.
+This repository holds only the privacy policy and about page (GitHub Pages) and release files. The app's source code is at [blueriderx/everyleaf](https://github.com/blueriderx/everyleaf) (MIT).
