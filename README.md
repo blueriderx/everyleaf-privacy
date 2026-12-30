@@ -34,8 +34,15 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 
 - [소개 페이지](https://blueriderx.github.io/everyleaf-privacy/about.html)
 - [개인정보처리방침](https://blueriderx.github.io/everyleaf-privacy/)
-- 후원: [Buy me a coffee](https://buymeacoffee.com/blueriderxm)
 - 문의: [blueridedmin@gmail.com](mailto:blueridedmin@gmail.com)
+
+### 후원
+
+| 카카오페이 | 토스 |
+|---|---|
+| <img src="kakao.jpg" width="180" alt="카카오페이 후원 QR 코드"> | <img src="toss.jpg" width="180" alt="토스 후원 QR 코드"> |
+
+휴대폰에서는 [카카오페이 링크](https://qr.kakaopay.com/2810060111426499510029069c402730)를 누르세요.
 
 이 저장소에는 개인정보처리방침·소개 페이지(GitHub Pages)와 배포 파일(Releases)만 있습니다. 앱 소스 코드는 공개하지 않습니다.
 
