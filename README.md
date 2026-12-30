@@ -10,14 +10,14 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 
 **지원 형식**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
 
-### 0.1.6 바뀐 점 (2026-12-26)
+### 0.1.7 바뀐 점 (2026-12-31)
 
-- **번역**: 글로 된 책의 지금 쪽을 기기 안에서 번역해 그 자리에 보여 줍니다(Android, iOS·macOS 26 이상. Android 는 Google 번역 사용).
-- **컷 보기**: 만화를 한 컷씩 잘라 크게 봅니다. 세로로 스크롤하는 웹툰에서도 됩니다.
-- **확대**: 이미지 책과 PDF 를 확대 버튼, 두 손가락, 두 번 탭으로 확대합니다.
-- **보기 옵션**: 글 책·PDF·이미지 책에 맞는 항목만 나옵니다.
-- **보기 전체화면 옵션**: 전체화면에서 작업표시줄(Windows)·Dock 과 메뉴 막대(Mac)·내비게이션 바(Android)를 남길 수 있습니다.
-- **기본 문자 인코딩**: 자동으로 알아내지 못한 글에 쓸 인코딩을 설정에서 고릅니다.
+- **만화 번역**: 그림에서 글자를 찾아 말풍선 자리에 번역을 보여 줍니다. 원문은 일본어·영어·중국어·한국어(Windows·Android, macOS 15 이상). Windows 와 macOS 26 미만은 외부 AI 서버가 있어야 번역됩니다.
+- **외부 AI 번역**: OpenAI 호환 서버 주소나 API 키를 넣어 책과 만화를 번역합니다. 설정에서 연결을 확인할 수 있습니다.
+- **미리 번역**: 다음 컷이나 쪽을 미리 번역해 둡니다.
+- **화질 보정**: 누렇거나 흐린 스캔본을 [자동]이나 슬라이더로 또렷하게 봅니다. 원본 파일은 그대로입니다.
+- **가로 띠 보기**: 만화 한 쪽의 컷 줄을 옆으로 이어 붙여 넘깁니다.
+- **화면 정리**: 여백 조절, 아래 메뉴의 화면 회전(Android), 모르는 확장자는 텍스트로 열기.
 
 ### 다운로드
 
@@ -54,14 +54,14 @@ A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more �
 
 **Supported formats**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
 
-### What's new in 0.1.6 (2026-12-26)
+### What's new in 0.1.7 (2026-12-31)
 
-- **Translation**: translates the current page of a text book in place, on your device (Android; iOS and macOS 26 or later. Android uses Google Translate).
-- **Panel view**: read comics one cropped, enlarged panel at a time, including vertically scrolling webtoons.
-- **Zoom**: enlarge image books and PDFs with the Zoom button, by pinching or by double-tapping.
-- **Display options**: only the items that apply to text books, PDFs or image books are shown.
-- **Full screen option**: keep the taskbar (Windows), the Dock and menu bar (Mac) or the navigation bar (Android) visible in full screen.
-- **Default text encoding**: choose the encoding used when a text file's encoding can't be detected.
+- **Comic translation**: finds the text in the image and shows the translation in each speech bubble. From Japanese, English, Chinese and Korean (Windows, Android, macOS 15 or later). Windows and macOS versions before 26 need an external AI server to translate.
+- **External AI translation**: translate books and comics with your own OpenAI-compatible server or API key, and check the connection in settings.
+- **Translate ahead**: the next panel or page is translated in advance.
+- **Image enhancement**: clear up yellowed or faint scans with Auto or sliders. The original file isn't changed.
+- **Panel rows**: the rows of a comic page are joined side by side, so you read across.
+- **Tidier screens**: adjustable margins, a rotate button in the bottom menu (Android), and unknown file types open as text.
 
 ### Download
 
