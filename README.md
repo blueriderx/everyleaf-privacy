@@ -25,7 +25,7 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 |---|---|
 | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9PF8N3MCN6D8) · [설치 파일](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe) |
 | Mac | [앱 받기(zip)](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-mac.zip) |
-| Android | [APK 받기](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk) |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=kr.everyleaf.app) · [APK 받기](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk)<br>Google Play 판은 0.1.4라 APK보다 기능이 적습니다. 두 판은 서로 덮어 설치할 수 없습니다. |
 | 웹 | [브라우저에서 바로 쓰기](https://everyleaf.everyleaf.workers.dev/) |
 
 지난 버전은 [Releases](https://github.com/blueriderx/everyleaf-privacy/releases)에 있습니다.
@@ -69,7 +69,7 @@ A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more �
 |---|---|
 | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9PF8N3MCN6D8) · [Installer](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-setup.exe) |
 | Mac | [Download app (zip)](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf-mac.zip) |
-| Android | [Download APK](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk) |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=kr.everyleaf.app) · [Download APK](https://github.com/blueriderx/everyleaf-privacy/releases/latest/download/Everyleaf.apk)<br>The Google Play version is 0.1.4 and has fewer features than the APK. Neither version can be installed over the other. |
 | Web | [Use it in your browser](https://everyleaf.everyleaf.workers.dev/) |
 
 Older versions are on [Releases](https://github.com/blueriderx/everyleaf-privacy/releases).
