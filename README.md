@@ -10,13 +10,13 @@ txt·epub·pdf·docx·hwp·cbz 등 여러 형식의 책을 한 곳에서 읽는 
 
 **지원 형식**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
 
-### 0.1.7 바뀐 점 (2026-12-31)
+### 0.1.7 바뀐 점 (2027-01-03)
 
-- **만화 번역**: 그림에서 글자를 찾아 말풍선 자리에 번역을 보여 줍니다. 원문은 일본어·영어·중국어·한국어(Windows·Android, macOS 15 이상). Windows 와 macOS 26 미만은 외부 AI 서버가 있어야 번역됩니다.
-- **외부 AI 번역**: OpenAI 호환 서버 주소나 API 키를 넣어 책과 만화를 번역합니다. 설정에서 연결을 확인할 수 있습니다.
-- **미리 번역**: 다음 컷이나 쪽을 미리 번역해 둡니다.
+- **서버의 책 읽기**: NAS 같은 WebDAV·FTP 서버와 OPDS 카탈로그(Calibre·Kavita·Komga 등)의 책을 바로 엽니다. 서버의 파일은 읽기만 합니다.
 - **화질 보정**: 누렇거나 흐린 스캔본을 [자동]이나 슬라이더로 또렷하게 봅니다. 원본 파일은 그대로입니다.
 - **가로 띠 보기**: 만화 한 쪽의 컷 줄을 옆으로 이어 붙여 넘깁니다.
+- **다음 파일로 이어 보기**: 마지막 쪽에서 더 넘기면 같은 폴더의 다음 파일이 열립니다. 키보드에서는 ] 와 [ 로 언제든 다음·이전 파일을 엽니다. 압축 만화는 다음 압축 파일, 그림 폴더는 다음 폴더로 갑니다.
+- **컷 보기**: 두 쪽을 펼친 화면 캡처를 좌우 쪽으로 나눕니다. 칸이 겹치거나 여백 없이 붙은 만화는 칸 찾기 모델을 받으면 더 정확히 나눕니다(Windows·Android 약 121MB, 맥·iPhone·iPad 약 60MB). 모델은 컷 보기 막대의 [AI 받기]로도 받을 수 있고, 모델로 나눈 쪽은 막대에 AI 라고 표시됩니다.
 - **화면 정리**: 여백 조절, 아래 메뉴의 화면 회전(Android), 모르는 확장자는 텍스트로 열기.
 
 ### 다운로드
@@ -54,13 +54,13 @@ A reader for books in many formats — txt, epub, pdf, docx, hwp, cbz and more �
 
 **Supported formats**: txt, md, html, epub, pdf, docx, doc, odt, hwp, hwpx, rtf, fb2, mht, umd, cbz, chm, zip, mobi, azw3, azw
 
-### What's new in 0.1.7 (2026-12-31)
+### What's new in 0.1.7 (2027-01-03)
 
-- **Comic translation**: finds the text in the image and shows the translation in each speech bubble. From Japanese, English, Chinese and Korean (Windows, Android, macOS 15 or later). Windows and macOS versions before 26 need an external AI server to translate.
-- **External AI translation**: translate books and comics with your own OpenAI-compatible server or API key, and check the connection in settings.
-- **Translate ahead**: the next panel or page is translated in advance.
+- **Books on your server**: open books straight from WebDAV and FTP servers such as a NAS, and from OPDS catalogs (Calibre, Kavita, Komga and others). Files on the server are only read, never changed.
 - **Image enhancement**: clear up yellowed or faint scans with Auto or sliders. The original file isn't changed.
 - **Panel rows**: the rows of a comic page are joined side by side, so you read across.
+- **On to the next file**: turn past the last page to open the next file in the same folder. On a keyboard, press ] or [ at any time for the next or previous file. Comic archives go to the next archive, image folders to the next folder.
+- **Panel view**: screenshots of a two-page spread are now split into left and right pages. For comics whose panels overlap or touch, download the panel detection model for more accurate panels (about 121 MB on Windows and Android, 60 MB on Mac, iPhone and iPad). You can also get the model with the AI download button in the panel view bar, and pages split by the model show AI there.
 - **Tidier screens**: adjustable margins, a rotate button in the bottom menu (Android), and unknown file types open as text.
 
 ### Download
